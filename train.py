@@ -31,4 +31,4 @@ def train_model(n_estimators,max_depth,version):
 
     print("Saved ",filename)
 
-train_model(50,3,"v1")
+train_model(100,5,"v2")
